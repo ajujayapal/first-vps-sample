@@ -1,0 +1,36 @@
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 90vh;
+    max-height: 90vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    display: block;
+    width: 50%;
+}
+
+.card-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: gray;
+}
+
+.card-image-container {
+    display: flex;
+    max-width: 100px;
+}
+
+.card-image {
+    padding: 1rem;
+}
+
+.card-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
